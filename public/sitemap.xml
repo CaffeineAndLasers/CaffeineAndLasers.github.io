@@ -1289,4 +1289,20 @@
     <priority>0.7</priority>
   </url>
   
+  
+  <url>
+    <loc>https://caffeineandlasers.com/garden/Space/WhatIsTheAussieSpaceIndustry.html</loc>
+    <lastmod>2026-12-02T11:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  
+  <url>
+    <loc>https://caffeineandlasers.com/garden/space.html</loc>
+    <lastmod>2026-12-02T11:55:39Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
 </urlset>

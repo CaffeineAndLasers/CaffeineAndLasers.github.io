@@ -65,14 +65,22 @@ module.exports = function (eleventyConfig) {
     });
   });
 
-  // An all updates (blog posts and notes) collection
+  // Blog posts, notes, and the latest published revision of each garden page.
   eleventyConfig.addCollection("updates", function(collectionApi) {
-    return collectionApi.getFilteredByGlob([
+    const posts = collectionApi.getFilteredByGlob([
       "content/blogs/*.{html,md}",
       "content/notes/*.{html,md}"
-    ]).sort((a, b) => {
-      return b.date - a.date; // Sort in reverse chronological order (newest first)
-    });
+    ]).map(post => ({ post, date: post.date }));
+
+    const gardenUpdates = collectionApi.getFilteredByGlob([
+      "content/garden.md",
+      "content/garden/**/*.{html,md}"
+    ]).filter(post => post.url && (post.data.lastEdited || post.data.date))
+      .map(post => ({ post, date: new Date(post.data.lastEdited || post.data.date) }))
+      .filter(({ date }) => Number.isFinite(date.getTime()))
+      .map(({ post, date }) => ({ post, date, gardenRevision: date.toISOString() }));
+
+    return posts.concat(gardenUpdates).sort((a, b) => b.date - a.date);
   });
 
   // Add date filter for RSS
@@ -88,9 +96,23 @@ module.exports = function (eleventyConfig) {
       .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "");
   });
 
+  eleventyConfig.addFilter("resolveUrl", function(url, baseUrl) {
+    return new URL(url, baseUrl).href;
+  });
+
   // Convert relative URLs to absolute URLs for RSS feeds
-  eleventyConfig.addFilter("absoluteUrl", function(content, baseUrl) {
+  eleventyConfig.addFilter("absoluteUrl", function(content, baseUrl, pageUrl) {
     if (!content) return content;
+    if (pageUrl) {
+      return content.replace(/(\s(?:href|src)=)(["'])(.*?)\2/gi, (attribute, name, quote, url) => {
+        if (/^[a-z][a-z0-9+.-]*:/i.test(url)) return attribute;
+        try {
+          return `${name}${quote}${new URL(url, pageUrl).href}${quote}`;
+        } catch {
+          return attribute;
+        }
+      });
+    }
     // Replace relative paths like ../Assets/ or ./Assets/ with absolute URLs
     return content
       .replace(/src="\.\.\/Assets\//g, `src="${baseUrl}/Assets/`)

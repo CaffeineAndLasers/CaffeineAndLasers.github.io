@@ -16,7 +16,22 @@ permalink: /feed.xml # Ensure it outputs to the root
     <lastBuildDate>{% if allItems.length > 0 %}{{ allItems[0].date | date: "%a, %d %b %Y %H:%M:%S %z" }}{% else %}{{ "now" | date: "%a, %d %b %Y %H:%M:%S %z" }}{% endif %}</lastBuildDate>
     <ttl>1440</ttl>
 
-    {% for post in collections.updates %}
+    {%- for update in collections.updates %}
+      {%- assign post = update.post %}
+      {%- if update.gardenRevision %}
+        {%- assign gardenUrl = post.url | resolveUrl: rootURL %}
+    <item>
+      <title><![CDATA[Garden: {{ post.data.title | toCdata }}]]></title>
+      {%- if post.data.description %}
+      <description><![CDATA[{{ post.data.description | toCdata }}]]></description>
+      {%- endif %}
+      <content:encoded><![CDATA[{{ post.templateContent | absoluteUrl: rootURL, gardenUrl | toCdata }}]]></content:encoded>
+      <link>{{ gardenUrl | escape }}</link>
+      <guid isPermaLink="false">{{ gardenUrl | escape }}#{{ update.gardenRevision }}</guid>
+      <pubDate>{{ update.date | dateToRfc822 }}</pubDate>
+      <category>Garden</category>
+    </item>
+      {%- else %}
     <item>
       <title><![CDATA[{{ post.data.title | toCdata }}]]></title>
       <description><![CDATA[{{ post.data.description | toCdata }}]]></description>
@@ -25,7 +40,8 @@ permalink: /feed.xml # Ensure it outputs to the root
       <guid isPermaLink="true">{{ rootURL }}{{ post.url }}</guid>
       <pubDate>{{ post.date | date: "%a, %d %b %Y %H:%M:%S %z" }}</pubDate>
     </item>
-    {% endfor %}
+      {%- endif %}
+    {%- endfor %}
     {% assign sortedBooks = collections.books | sort: 'date' | reverse %}
     {% for book in sortedBooks %}
     <item>

@@ -6,10 +6,52 @@
     <link>https://caffeineandlasers.com</link>
     <atom:link href="https://caffeineandlasers.com/feed.xml" rel="self" type="application/rss+xml"/>
     
-    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +1100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +1100</lastBuildDate>
     <ttl>1440</ttl>
-
-    
+    <item>
+      <title><![CDATA[Garden: Garden]]></title>
+      <content:encoded><![CDATA[<h1>Garden</h1>
+<ul>
+<li>
+<p><a href="https://caffeineandlasers.com/garden/free-space-laser-communications.html">Free Space Laser Communications</a></p>
+</li>
+<li>
+<p><a href="https://caffeineandlasers.com/garden/space.html">Space</a></p>
+</li>
+</ul>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden.html#2026-12-02T00:00:00.000Z</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
+    <item>
+      <title><![CDATA[Garden: What is the Australian Space Industry]]></title>
+      <content:encoded><![CDATA[<h1>What is the Australian Space Industry</h1>
+<p>I might fill this in with my thoughts later, but check out this video to begin with.</p>
+<p><a href="https://www.youtube.com/embed/Eu9EXfBvcpw">Why Australia might be a dark horse in the space race</a></p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Eu9EXfBvcpw?si=YGS7eCfhFG5ZM3Ei" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p>Till next time</p>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/Space/WhatIsTheAussieSpaceIndustry.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/Space/WhatIsTheAussieSpaceIndustry.html#2026-12-02T00:00:00.000Z</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
+    <item>
+      <title><![CDATA[Garden: Space]]></title>
+      <content:encoded><![CDATA[<h1>The Space Industry</h1>
+<p>Here is where I talk about the space industry, and what space can do for us on Earth. This is NOT astronomy, so if you want to learn about black holes or something, you will need to find another blog.</p>
+<p>Lets start off with the elephant in the room. What the hell is an Aussie doing talking about the space industry.</p>
+<ul>
+<li><a href="https://caffeineandlasers.com/garden/Space/WhatIsTheAussieSpaceIndustry.html">What even is the Australian Space Industry</a></li>
+</ul>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/space.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/space.html#2026-12-02T00:00:00.000Z</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
     <item>
       <title><![CDATA[Reflections on the Tough Guy Book Club]]></title>
       <description><![CDATA[Reflections on finding books, beers and community at the Tough Guy Book Club in Gosford.]]></description>
@@ -58,7 +100,6 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ReflectionsontheToughGuyBookClub.html</guid>
       <pubDate>Tue, 01 Dec 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[We're so back]]></title>
       <description><![CDATA[A little reminder that the lows don't last forever.]]></description>
@@ -68,7 +109,201 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/WereSoBack.html</guid>
       <pubDate>Tue, 24 Nov 2026 11:00:00 +1100</pubDate>
     </item>
-    
+    <item>
+      <title><![CDATA[Garden: The Downsides of Free Space Optical Comms]]></title>
+      <content:encoded><![CDATA[<h1>The Downsides of Free Space Optical Comms</h1>
+<p>In the last post, we discussed <a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html">why optical links can send data much faster than radio</a>. That leaves a question: why are spacecraft still launching with big hulking antennas?</p>
+<p>Well, it hurts me to admit this, but optics can't do everything. There are a few fundamental issues with optics that we can't get around.</p>
+<h2>Pointing and tracking</h2>
+<p>The first thing you might be thinking is, “Isn't it really hard to aim the laser?” It is, but the engineers are really good. With some very smart algorithms and very precise (and expensive) telescope mounts, we can aim our laser accurately over hundreds of thousands of kilometres. Great! There's a catch, though: how do we coordinate the pointing and tracking dance before we've established communications? This is where radio comes in. Radio is great: you barely need to aim it. We can use radio to coordinate the pointing and tracking until the optical link is locked on.</p>
+<h2>Clouds and geographic diversity</h2>
+<p>The other thing we need to discuss is clouds. The god damn clouds.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/old-man-yells-at-cloud.png" alt="A Simpsons newspaper headline reads “Old Man Yells at Cloud.”"></p>
+<p>While clear air is transparent at the near-infrared wavelengths we use, clouds are made of water droplets and ice crystals that scatter the light. So if a cloud comes between our ground station and our spacecraft, we're boned.</p>
+<p>We can't do much about the clouds at any one site, but we can work around them with <strong>geographic diversity</strong>: we put ground stations fucking everywhere and hope that one of them isn't clouded out. My PhD “big brother” (same supervisor, but he graduated before me) did a lot of work on this in <a href="https://opg.optica.org/jocn/abstract.cfm?uri=jocn-15-7-415">Availability, outage, and capacity of spatially correlated, Australasian free-space optical networks</a> (or the <a href="https://arxiv.org/abs/2211.09248">non-paywalled version</a>). In that study, with just three sites, at least one had clear skies 69% of the time. That percentage climbs quickly as we add more sites.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/australasian-optical-link-availability.png" alt="Map showing how often skies are clear for optical links across Australia and New Zealand."></p>
+<h2>Atmospheric turbulence</h2>
+<p>And finally, even if you can point at the spacecraft accurately and there are no clouds, your link can still be disrupted by atmospheric turbulence.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/road-heat-shimmer.png" alt="Heat shimmer distorts the view of a road in the distance."><br>
+<em>Credit: <a href="https://www.tuev-nord.de/en/knowledge/explore/why-does-the-air-shimmer-in-the-summer/">Why does the air shimmer in the summer? | TÜV NORD</a>.</em></p>
+<p>The air between us and the spacecraft is moving. As pockets of air at different temperatures move around, they distort our laser beam, much like hot air distorts the view of a distant road. That can reduce the power reaching our detector and force us to lower the data rate. We discussed what sets that limit in <a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html">Why Optical Links Increase Data Rates</a>.</p>
+<p>Fortunately, we can copy the astronomers' homework here. They've been working on this for decades using a technique known as <a href="https://caffeineandlasers.com/blogs/phdAt5Levels.html">adaptive optics</a>, which measures and corrects those distortions in real time. A full explanation will come in a future entry.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/discoveries-at-eso.jpg" alt="Cover of Discoveries at ESO, with an illustration of a wavy surface beneath a starry sky."></p>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/The%20downsides%20of%20Free%20Space%20Optical%20Comms.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/The%20downsides%20of%20Free%20Space%20Optical%20Comms.html#2026-11-23T00:00:00.000Z</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
+    <item>
+      <title><![CDATA[Garden: Free Space Laser Communications]]></title>
+      <content:encoded><![CDATA[<h1>Free Space Laser Communications</h1>
+<p>This is the topic of my PhD. As I am in the process of writing up my thesis, I plan on updating my site with general audience explanations of my work. Particularly around the introduction.</p>
+<p>To get a short vesion of what I work on, check out this older blogpost: <a href="https://caffeineandlasers.com/blogs/phdAt5Levels.html">My PhD Explained at 5 Levels</a>.</p>
+<p>In terms of <strong>why</strong> we care about doing laser comms in space, I have written up the following articles:</p>
+<ul>
+<li><a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20do%20we%20need%20all%20the%20data%20in%20space%20anyway.html">Why do we need all the data in space anyway</a></li>
+<li><a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html">Why Optical Increases Datarates</a></li>
+</ul>
+<p>On the trade-offs:</p>
+<ul>
+<li><a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/The%20downsides%20of%20Free%20Space%20Optical%20Comms.html">The Downsides of Free Space Optical Comms</a></li>
+</ul>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/free-space-laser-communications.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/free-space-laser-communications.html#2026-11-23T00:00:00.000Z</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
+    <item>
+      <title><![CDATA[Garden: Why Optical Links Increase Data Rates]]></title>
+      <content:encoded><![CDATA[<h1>Why Optical Links Increase Data Rates</h1>
+<p><img src="https://caffeineandlasers.com/Assets/RFvsLaser.gif" alt="Animation comparing radio and laser communications"><br>
+<em>Animation source: <a href="https://imgur.com/gallery/laser-communication-lasercom-animations-84QHDOL">Laser Communication (Lasercom) Animations on Imgur</a>.</em></p>
+<p>During the Artemis II mission in April 2026, <a href="https://rsaa.anu.edu.au/news-events/news/moment-we-connected-aretmis-ii-see-moon-never">our lab at Mount Stromlo received data from the Orion spacecraft by laser</a> at <strong>260 megabits per second</strong> from <strong>343,000 kilometres away</strong>. For comparison, Orion’s onboard radio link could only send data at <a href="https://ntrs.nasa.gov/api/citations/20230001988/downloads/230305%20OFC%20Robinson%20Optical%20Communications%20for%20Space%20Exploration%20and%20Science%20RR.pdf#page=11"><strong>2 megabits per second</strong></a>.</p>
+<p>The laser’s light doesn't travel any faster, both infrared and radio travel at the speed of light. The laser link could just send more data in the same amount of time. Why is this?</p>
+<p>The short answer is: since infrared light has a higher frequency than radio, we can modualte it faster. Switching it on and off more quickly means we can fit more 1s and 0s in the laser per second.</p>
+<p>That is the short answer. To anser it proppelry, we need to talk about, <strong>bandwidth</strong>: how wide a slice of the spectrum a signal uses.</p>
+<p>Both radio and laser links start with a wave called a <em>carrier</em>. To send a message, you change that wave in a pattern the receiver can read. For example, in FM radio we mix the carrier wave with the audio wave, to modulate its frequency, as you can see in the left hand column below.</p>
+<p><img src="https://caffeineandlasers.com/Assets/BandwidthInfographic.png" alt="The carrier is a single spike at 150 Hz. After modulation, the signal spreads out around 150 Hz, with a purple bracket marking about 82 Hz of occupied bandwidth."></p>
+<p>But look at the right-hand column, this is the frequencies that our communication beam uses up.. The plain carrier at the top is a single spike at 150 Hz. But when we mix is with the audio signal, the frequency spreads out, and uses a range of frequencies around it. The purple bracket marks the band that contains 99% of the signal’s power. It’s about 82 Hz wide: that’s the signal’s <em>occupied bandwidth</em>. We can express this as a percentage, the bandiwidth is about 54% of the size of the carrier frequency.</p>
+<p>The reason this is important, is that the theoretical <em>maximum ammount of information</em> a wave can carry, given by the Shannon–Hartley theorem, depends on the bandwidth of the signal. So if we want to transer something more complicated than audio, lets say video, we would need a MUCH larger bandwidth than the one we gave above.</p>
+<details class="callout note">
+  <summary><strong>The "I'm not scared of maths" button</strong></summary>
+<p>The Shannon-Hartley theorem says that theoretical capacity of a channel in bits per second <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.05ex;" xmlns="http://www.w3.org/2000/svg" width="1.719ex" height="1.645ex" role="img" focusable="false" viewBox="0 -705 760 727" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D436" d="M50 252Q50 367 117 473T286 641T490 704Q580 704 633 653Q642 643 648 636T656 626L657 623Q660 623 684 649Q691 655 699 663T715 679T725 690L740 705H746Q760 705 760 698Q760 694 728 561Q692 422 692 421Q690 416 687 415T669 413H653Q647 419 647 422Q647 423 648 429T650 449T651 481Q651 552 619 605T510 659Q484 659 454 652T382 628T299 572T226 479Q194 422 175 346T156 222Q156 108 232 58Q280 24 350 24Q441 24 512 92T606 240Q610 253 612 255T628 257Q648 257 648 248Q648 243 647 239Q618 132 523 55T319 -22Q206 -22 128 53T50 252Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math></mjx-assistive-mml></mjx-container>, is given by the Bandwidth <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="1.717ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 759 683" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D435" d="M231 637Q204 637 199 638T194 649Q194 676 205 682Q206 683 335 683Q594 683 608 681Q671 671 713 636T756 544Q756 480 698 429T565 360L555 357Q619 348 660 311T702 219Q702 146 630 78T453 1Q446 0 242 0Q42 0 39 2Q35 5 35 10Q35 17 37 24Q42 43 47 45Q51 46 62 46H68Q95 46 128 49Q142 52 147 61Q150 65 219 339T288 628Q288 635 231 637ZM649 544Q649 574 634 600T585 634Q578 636 493 637Q473 637 451 637T416 636H403Q388 635 384 626Q382 622 352 506Q352 503 351 500L320 374H401Q482 374 494 376Q554 386 601 434T649 544ZM595 229Q595 273 572 302T512 336Q506 337 429 337Q311 337 310 336Q310 334 293 263T258 122L240 52Q240 48 252 48T333 46Q422 46 429 47Q491 54 543 105T595 229Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi></math></mjx-assistive-mml></mjx-container> in hertz, multiplies by the <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.546ex;" xmlns="http://www.w3.org/2000/svg" width="3.879ex" height="2.116ex" role="img" focusable="false" viewBox="0 -694 1714.6 935.4" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z" style="stroke-width: 3;"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(278,0)" style="stroke-width: 3;"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(778,0)" style="stroke-width: 3;"/></g><g data-mml-node="mn" transform="translate(1311,-241.4) scale(0.707)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z" style="stroke-width: 3;"/></g></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>log</mi><mn>2</mn></msub></math></mjx-assistive-mml></mjx-container> of <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="1.131ex" height="1.507ex" role="img" focusable="false" viewBox="0 -666 500 666" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><path data-c="31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></mjx-assistive-mml></mjx-container> plus the Signal to noise ration <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="4.6ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 2033 1000" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D446" d="M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z" style="stroke-width: 3;"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(645,0)"><g data-mml-node="mo"><path data-c="2F" d="M423 750Q432 750 438 744T444 730Q444 725 271 248T92 -240Q85 -250 75 -250Q68 -250 62 -245T56 -231Q56 -221 230 257T407 740Q411 750 423 750Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mi" transform="translate(1145,0)"><path data-c="1D441" d="M234 637Q231 637 226 637Q201 637 196 638T191 649Q191 676 202 682Q204 683 299 683Q376 683 387 683T401 677Q612 181 616 168L670 381Q723 592 723 606Q723 633 659 637Q635 637 635 648Q635 650 637 660Q641 676 643 679T653 683Q656 683 684 682T767 680Q817 680 843 681T873 682Q888 682 888 672Q888 650 880 642Q878 637 858 637Q787 633 769 597L620 7Q618 0 599 0Q585 0 582 2Q579 5 453 305L326 604L261 344Q196 88 196 79Q201 46 268 46H278Q284 41 284 38T282 19Q278 6 272 0H259Q228 2 151 2Q123 2 100 2T63 2T46 1Q31 1 31 10Q31 14 34 26T39 40Q41 46 62 46Q130 49 150 85Q154 91 221 362L289 634Q287 635 234 637Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi><mrow data-mjx-texclass="ORD"><mo>/</mo></mrow><mi>N</mi></math></mjx-assistive-mml></mjx-container>. i.e.</p>
+<mjx-container class="MathJax" jax="SVG" display="true" style="direction: ltr; display: block; text-align: center; margin: 1em 0; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="20.967ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 9267.2 1000" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D436" d="M50 252Q50 367 117 473T286 641T490 704Q580 704 633 653Q642 643 648 636T656 626L657 623Q660 623 684 649Q691 655 699 663T715 679T725 690L740 705H746Q760 705 760 698Q760 694 728 561Q692 422 692 421Q690 416 687 415T669 413H653Q647 419 647 422Q647 423 648 429T650 449T651 481Q651 552 619 605T510 659Q484 659 454 652T382 628T299 572T226 479Q194 422 175 346T156 222Q156 108 232 58Q280 24 350 24Q441 24 512 92T606 240Q610 253 612 255T628 257Q648 257 648 248Q648 243 647 239Q618 132 523 55T319 -22Q206 -22 128 53T50 252Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(1037.8,0)"><path data-c="3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(2093.6,0)"><path data-c="1D435" d="M231 637Q204 637 199 638T194 649Q194 676 205 682Q206 683 335 683Q594 683 608 681Q671 671 713 636T756 544Q756 480 698 429T565 360L555 357Q619 348 660 311T702 219Q702 146 630 78T453 1Q446 0 242 0Q42 0 39 2Q35 5 35 10Q35 17 37 24Q42 43 47 45Q51 46 62 46H68Q95 46 128 49Q142 52 147 61Q150 65 219 339T288 628Q288 635 231 637ZM649 544Q649 574 634 600T585 634Q578 636 493 637Q473 637 451 637T416 636H403Q388 635 384 626Q382 622 352 506Q352 503 351 500L320 374H401Q482 374 494 376Q554 386 601 434T649 544ZM595 229Q595 273 572 302T512 336Q506 337 429 337Q311 337 310 336Q310 334 293 263T258 122L240 52Q240 48 252 48T333 46Q422 46 429 47Q491 54 543 105T595 229Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(3019.2,0)"><g data-mml-node="mi"><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z" style="stroke-width: 3;"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(278,0)" style="stroke-width: 3;"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(778,0)" style="stroke-width: 3;"/></g><g data-mml-node="mn" transform="translate(1311,-241.4) scale(0.707)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mo" transform="translate(4733.8,0)"><path data-c="2061" d="" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(4733.8,0)"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mn" transform="translate(5122.8,0)"><path data-c="31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(5845,0)"><path data-c="2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(6845.2,0)"><path data-c="1D446" d="M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z" style="stroke-width: 3;"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(7490.2,0)"><g data-mml-node="mo"><path data-c="2F" d="M423 750Q432 750 438 744T444 730Q444 725 271 248T92 -240Q85 -250 75 -250Q68 -250 62 -245T56 -231Q56 -221 230 257T407 740Q411 750 423 750Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mi" transform="translate(7990.2,0)"><path data-c="1D441" d="M234 637Q231 637 226 637Q201 637 196 638T191 649Q191 676 202 682Q204 683 299 683Q376 683 387 683T401 677Q612 181 616 168L670 381Q723 592 723 606Q723 633 659 637Q635 637 635 648Q635 650 637 660Q641 676 643 679T653 683Q656 683 684 682T767 680Q817 680 843 681T873 682Q888 682 888 672Q888 650 880 642Q878 637 858 637Q787 633 769 597L620 7Q618 0 599 0Q585 0 582 2Q579 5 453 305L326 604L261 344Q196 88 196 79Q201 46 268 46H278Q284 41 284 38T282 19Q278 6 272 0H259Q228 2 151 2Q123 2 100 2T63 2T46 1Q31 1 31 10Q31 14 34 26T39 40Q41 46 62 46Q130 49 150 85Q154 91 221 362L289 634Q287 635 234 637Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(8878.2,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="block" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; overflow: hidden; width: 100%;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>C</mi><mo>=</mo><mi>B</mi><msub><mi>log</mi><mn>2</mn></msub><mo data-mjx-texclass="NONE">⁡</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>S</mi><mrow data-mjx-texclass="ORD"><mo>/</mo></mrow><mi>N</mi><mo stretchy="false">)</mo></math></mjx-assistive-mml></mjx-container><p>This means that at the same signal-to-noise ratio, doubling the bandwidth doubles the theoretical capacity.</p>
+</details>
+<p>This is why infrared frequencies come in handy. The laser carrier frequency is much higher than a radio’s. So if you take the same percentage of each carrier frequency, the laser gets a much wider band. Same fraction of the pie, much bigger slice.</p>
+<p>Here’s what that looks like if we give each signal a bandwidth of <strong>0.02% of its carrier frequency</strong>:</p>
+<div class="bandwidth-comparison-table">
+<table>
+<thead>
+<tr>
+<th>Carrier</th>
+<th style="text-align:right">Carrier frequency</th>
+<th style="text-align:right">Bandwidth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radio</td>
+<td style="text-align:right">1 GHz</td>
+<td style="text-align:right">200 kHz</td>
+</tr>
+<tr>
+<td>Microwave</td>
+<td style="text-align:right">10 GHz</td>
+<td style="text-align:right">2 MHz</td>
+</tr>
+<tr>
+<td>Infrared laser (1550 nm)</td>
+<td style="text-align:right">193.4 THz</td>
+<td style="text-align:right">38.7 GHz</td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="callout note">
+  <summary><strong>The maths: fractional bandwidth</strong></summary>
+<mjx-container class="MathJax" jax="SVG" display="true" style="direction: ltr; display: block; text-align: center; margin: 1em 0; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="36.428ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 16101.3 1000" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D435" d="M231 637Q204 637 199 638T194 649Q194 676 205 682Q206 683 335 683Q594 683 608 681Q671 671 713 636T756 544Q756 480 698 429T565 360L555 357Q619 348 660 311T702 219Q702 146 630 78T453 1Q446 0 242 0Q42 0 39 2Q35 5 35 10Q35 17 37 24Q42 43 47 45Q51 46 62 46H68Q95 46 128 49Q142 52 147 61Q150 65 219 339T288 628Q288 635 231 637ZM649 544Q649 574 634 600T585 634Q578 636 493 637Q473 637 451 637T416 636H403Q388 635 384 626Q382 622 352 506Q352 503 351 500L320 374H401Q482 374 494 376Q554 386 601 434T649 544ZM595 229Q595 273 572 302T512 336Q506 337 429 337Q311 337 310 336Q310 334 293 263T258 122L240 52Q240 48 252 48T333 46Q422 46 429 47Q491 54 543 105T595 229Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(1036.8,0)"><path data-c="3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(2092.6,0)"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(2481.6,0)"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mo" transform="translate(3583,0)"><path data-c="2B" d="M56 237T56 250T70 270H369V420L370 570Q380 583 389 583Q402 583 409 568V270H707Q722 262 722 250T707 230H409V-68Q401 -82 391 -82H389H387Q375 -82 369 -68V230H70Q56 237 56 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(4583.2,0)"><path data-c="1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(5435.2,0)"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mo" transform="translate(6314.4,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(6925.6,0)"><path data-c="2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(7925.8,0)"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(8314.8,0)"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mo" transform="translate(9416.2,0)"><path data-c="2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(10416.4,0)"><path data-c="1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(11268.4,0)"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g><g data-mml-node="mo" transform="translate(12147.6,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(12814.4,0)"><path data-c="3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z" style="stroke-width: 3;"/></g><g data-mml-node="mn" transform="translate(13870.2,0)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(14370.2,0)"><path data-c="1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z" style="stroke-width: 3;"/></g><g data-mml-node="msub" transform="translate(15222.2,0)"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g></g></g></svg><mjx-assistive-mml unselectable="on" display="block" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; overflow: hidden; width: 100%;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>B</mi><mo>=</mo><mo stretchy="false">(</mo><msub><mi>f</mi><mi>c</mi></msub><mo>+</mo><mi>X</mi><msub><mi>f</mi><mi>c</mi></msub><mo stretchy="false">)</mo><mo>−</mo><mo stretchy="false">(</mo><msub><mi>f</mi><mi>c</mi></msub><mo>−</mo><mi>X</mi><msub><mi>f</mi><mi>c</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mi>X</mi><msub><mi>f</mi><mi>c</mi></msub></math></mjx-assistive-mml></mjx-container><p>Here <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.464ex;" xmlns="http://www.w3.org/2000/svg" width="1.989ex" height="2.059ex" role="img" focusable="false" viewBox="0 -705 879.2 910" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><path data-c="1D453" d="M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z" style="stroke-width: 3;"/></g><g data-mml-node="mi" transform="translate(523,-150) scale(0.707)"><path data-c="1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z" style="stroke-width: 3;"/></g></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>f</mi><mi>c</mi></msub></math></mjx-assistive-mml></mjx-container> is the carrier frequency and <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="1.928ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 852 683" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z" style="stroke-width: 3;"/></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></mjx-assistive-mml></mjx-container> is the fractional offset from the carrier to either edge of the band. In the table, <mjx-container class="MathJax" jax="SVG" style="direction: ltr; position: relative;"><svg style="overflow: visible; min-height: 1px; min-width: 1px; vertical-align: -0.186ex;" xmlns="http://www.w3.org/2000/svg" width="9.439ex" height="2.158ex" role="img" focusable="false" viewBox="0 -871.8 4172.2 953.8" aria-hidden="true"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D44B" d="M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z" style="stroke-width: 3;"/></g><g data-mml-node="mo" transform="translate(1129.8,0)"><path data-c="3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z" style="stroke-width: 3;"/></g><g data-mml-node="msup" transform="translate(2185.6,0)"><g data-mml-node="mn"><path data-c="31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z" style="stroke-width: 3;"/><path data-c="30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z" transform="translate(500,0)" style="stroke-width: 3;"/></g><g data-mml-node="TeXAtom" transform="translate(1033,393.1) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mo"><path data-c="2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z" style="stroke-width: 3;"/></g><g data-mml-node="mn" transform="translate(778,0)"><path data-c="34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z" style="stroke-width: 3;"/></g></g></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline" style="top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px); -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; position: absolute; padding: 1px 0px 0px 0px; border: 0px; display: block; width: auto; overflow: hidden;"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi><mo>=</mo><msup><mn>10</mn><mrow data-mjx-texclass="ORD"><mo>−</mo><mn>4</mn></mrow></msup></math></mjx-assistive-mml></mjx-container>: that’s 0.01% on each side, or 0.02% in total.</p>
+</details>
+<p>In this example, the laser gets nearly <strong>200,000 times the bandwidth</strong> of the 1 GHz radio signal. If both signals were equally strong relative to the noise at the receiver, the <a href="https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem">Shannon–Hartley theorem</a> says the laser link could theoretically carry nearly 200,000 times as much data per second.  Of course this is the theoretical maximum, not the actually achievable reates.</p>
+<p>Onboard the Artemis II mission, we demonstrated  a maximum speed of 260 Mbps at 343,000km though our lab in Mount Stromlo <a href="https://rsaa.anu.edu.au/news-events/news/moment-we-connected-aretmis-ii-see-moon-never">link</a>, compared to the S-Band RF link maxed out at 2Mbps <a href="https://ntrs.nasa.gov/api/citations/20230001988/downloads/230305%20OFC%20Robinson%20Optical%20Communications%20for%20Space%20Exploration%20and%20Science%20RR.pdf">Link-Slide 11</a></p>
+<p><a href="https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/">Put succinctly by Nasa's Kendall Murphy</a></p>
+<blockquote>
+<p>&quot;During the about 10-day journey, the laser communications system exchanged 484 gigabytes of data between Orion and Earth, roughly equivalent to 100 high-definition movies&quot;</p>
+</blockquote>
+<p>So if laser comms is so great, why did we still launch with a radio antenna at all? This high speed came at a cost. Laser communication requires very precise alignment, and good weather. Even a single cloud can break an optical link, and the laser tracking precedure between the spacecraft and the ground station requires a great deal of coordination between the two. As such, we still need a high reliability radio antenna on board.  The next entry covers <a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/The%20downsides%20of%20Free%20Space%20Optical%20Comms.html">the downsides of free space optical comms</a>.</p>
+<p>But what do we need all that data for? I answer that in this blogpost<br>
+<a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20do%20we%20need%20all%20the%20data%20in%20space%20anyway.html">Why do we need all the data in space anyway?</a></p>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html#2026-11-20T00:00:00.000Z</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
+    <item>
+      <title><![CDATA[Garden: Why do we need all the data in space anyway]]></title>
+      <content:encoded><![CDATA[<h1>Why do we need all the data in space anyway</h1>
+<p>We are putting more satellites into space every day. The current number is:</p>
+<a href="https://azmth.space/data">
+  <img
+    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fazmth.space%2Fstats.json&amp;query=%24.total&amp;label=Active%20satellites&amp;color=9b7ad4&amp;labelColor=292a3e&amp;style=for-the-badge"
+    alt="Active satellites"
+    width="300">
+</a>
+<a href="https://azmth.space/data">
+  <img
+    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fazmth.space%2Fstats.json&amp;query=%24.data_as_of&amp;label=Data%20updated&amp;color=9b7ad4&amp;labelColor=292a3e&amp;style=for-the-badge"
+    alt="Satellite data last updated"
+    width="350">
+</a>
+<p>And this is just the <strong>live</strong> satellites. Dead space junk is a whole other topic: See <a href="https://en.wikipedia.org/wiki/Kessler_syndrome">Kessler Syndrome</a>.</p>
+<p>Now most of these satellites are either for observations, or communication. They:</p>
+<ul>
+<li>They yell out the time and their location for navigation</li>
+<li>They point their sensors outwards for astronomy</li>
+<li>They point their sensors inwards for Earth observation</li>
+<li>Or they relay messages between eachother and Earth.</li>
+</ul>
+<p>Between all this they generate a LOT of data. So much data that we can't download it all. On this page I want to give a brief tour of the different things we are doing in space, and why we need so much data off of them.</p>
+<h2>Earth Observation</h2>
+<p>Let me talk about a small handful of the crazy applications we are already doing to use space to improve life on Earth.</p>
+<h3>Fire Monitoring</h3>
+<p>As an Australian, I have to talk about fire management, because we are all traumatised by the Black Summer bushfires of 2019/20 (and the 2009 Black Saturday bushfires, and the 2003 Canberra bushfires, and the 1938 Ash Wednesday bushfires ....)</p>
+<p>Turns out, there is a lot we can do from space to predict, monitor and track, and prevent wildfires.</p>
+<p><a href="https://earthfirealliance.org/about-firesat/">FireSat by Earthfire Alliance</a> is a multispectral imaging system (they measure visible and infrared) made up of a constellation of satellites which have an 80 m average resolution and as low as 1 hour between passes, which allows near real-time tracking of fires.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105151140.png" alt="Six views of a fire in red and infrared bands, revealing hot spots through smoke"><br>
+<em>FireSat's multispectral imaging, with red and 5 infrared cameras.</em></p>
+<p>In order to prevent fires, the Australian National University (My Uni) is working on the <a href="https://inspace.anu.edu.au/missions/ozfuel-1-satellite-payload-mission">OzFuel-1 Mission</a> which is an Earth observation satellite specifically designed to measure how much Eucalyptus trees there are in an area, and how dry they are. By tracking vegetation density and flammability, we can better direct hazard reduction burns and other risk mitigation strategies to address the fires before they start.</p>
+<p>Finally, we need to talk about the <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@0.0,0.0,3.0z">NASA <strong>Fire Information for Resource Management System</strong> (<strong>FIRMS</strong>)</a> which tracks active fire locations with satellites that pass over the same location 12 times a day with about a 1 km^2 resolution. Each satellite tracks &quot;thermal anomalies&quot;, i.e. really hot bits on the planet.</p>
+<p>You can go to the site right now, and you might notice that there happens to be a lot of these thermal anomalies in the Ukraine - Russia border region (assuming you are reading in 2026), how curious.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105152006.png" alt="FIRMS map of Europe and surrounding regions with thermal anomalies marked in red"><br>
+<em>Screenshot from FIRMS on 2026-November-05</em></p>
+<h3>Military</h3>
+<p>Yes, while I want to focus on the good things for the planet, we cannot ignore the military aspects. Satellite imaging has been invaluable for both Ukrainian defence and the Russian invaders. In addition to the very important civilian aspects of FIRMS, you can also use it to track which Russian refineries seem to be particularly susceptible to &quot;smoking accidents&quot;. These days, satellite imaging is ubiquitious, and even medium powers are have their own spy satellites. Even if you don't have your own satellites, you can always rent some form an online marketplace. This has gotten so cheap that even YouTubers and Twitter addicts can afford to rent it. Here are a few examples of Open Source Intelligence analysts estimating Russian armoured losses by counting how many tanks the Russians have pulled out of storage yards.</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=xF-S4ktINDU">YouTube - Russian Equipment Losses &amp; Reserves (2024) - The Changing Russian Force in Ukraine</a></li>
+<li><a href="https://x.com/HighMarsed">HighMarsed (@HighMarsed)</a></li>
+<li><a href="https://x.com/Jonpy99">Jompy (@Jonpy99)</a></li>
+</ul>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105155355.png" alt="A video screenshot comparing two satellite images of a military site"></p>
+<p>Maybe more relevant to us is maritime tracking.  Between Russian ghost fleets smuggling oil out of the country wearing false flags, illegal fishing, people and drug smuggling, and whatever the hell is going on in the Strait of Hormuz this week, there are a lot of good reasons for tracking the ships who don't want to be found.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105155518.png" alt="ICEYE radar image showing ships at sea, with two highlighted"><br>
+<em>Marketing material from <a href="https://www.iceye.com/defense-and-intelligence/use-cases/maritime-domain-awareness">ICEEYE</a></em></p>
+<p>One way we can do this from space is with Synthetic Aperture Radar (SAR), which lets us detect anything on the surface of Earth, regardless of time or cloud cover. <a href="https://knowledge-hub-gda.esa.int/eo_capability/ship-detection/">The European Space Agency's ship detection instruments can detect vessels as small as 4 metres</a>.</p>
+<p>This gets very difficult to scale up, however, as SAR datasets are huge, and they cannot possibly downlink all of the data using exisitng technology. As such they need to use some creative processing methods to reduce the downlink requirements.</p>
+<details class="callout note">
+  <summary><strong>AI In Space</strong></summary>
+  <p>As an aside, this has prompted one of the only good use cases for "AI in Space" which is to do all the data processing onboard the satellite and downlink the reduced datasets. This might mean doing all the calculations on board the satellite, or using "AI" (a classifier model) to decide which data is interesting enought to send first, and which is boring and can be deleted without analysis.</p>
+</details>
+<p>But if you can measure anything ON the surface of Earth, can we measure the surface of the Earth itself? It turns out the answer is yes.</p>
+<h3>Earth Surface Monitoring</h3>
+<p><a href="https://nisar.jpl.nasa.gov/">NISAR <strong>(NASA–ISRO Synthetic Aperture Radar)</strong></a> is a satellite which uses its onboard SAR to monitor how the Earth's surface itself is changing. With a maximum precision of around 1 cm change in height over an area half the size of a tennis court, the system is used to monitor glaciers, forests and agriculture, and measure tectonic activity like earthquakes and volcanoes.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105155619.png" alt="Radar image of farmland showing forests, wetlands, fields and irrigation in Minnesota"></p>
+<p>The mission also generates 80 terabytes of data every day. Like the previous example, it can't hope to downlink all that data, so it needs to perform onboard processing and prioritise what it thinks is important.</p>
+<h2>Pointing Outwards</h2>
+<p>If we want to talk about astronomy, the space telescopes are also getting thirsty for more data. The Hubble Space Telescope downlinks about 3 gigabytes per day, while the new Roman Space Telescope will need to downlink 1375 gigabytes per day.</p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105160549.png" alt="Chart comparing daily data sent to Earth: Hubble 2.7, Webb 58 and Roman 1,375 gigabytes"><br>
+<em><a href="https://oig.nasa.gov/wp-content/uploads/2024/07/ig-24-014.pdf">Source: Audit of the Nancy Grace Roman Space Telescope Project (PDF)</a></em></p>
+<p>And already the James Webb Space Telescope has to schedule its operations around downlink, since its downlink speed is so much slower than its imaging speed. Let me emphasize this. The $10 billion telescope &quot;wastes&quot; most of its capability because we cannot download the data as fast as it can generate it.</p>
+<h2>Other kinds of Space Science</h2>
+<p>Astronomy isn't the only science we do in space. It turns out microgravity is really useful when you are trying to build three-dimensional stuff!</p>
+<p>For example, growing complex biological tissue structures on Earth is difficult, since they will collapse under their own weight while we are growing them. However, we are seeing substantial progress on building complex 3D tissue structures in space's microgravity.</p>
+<p>This leads us to growing organoids, 3D bio-printing, complex drug development and other crazy things. The <a href="https://www.nasa.gov/missions/station/iss-research/3d-bioprinting/">Bio-fabrication facility onboard the ISS exists to perform many of these experiments</a></p>
+<p>Being free from gravity's oppression also helps material science. For example, onboard the ISS we have demonstrated manufacturing of extremely high-purity optic fibres with very low attenuation, <a href="https://www.nasa.gov/missions/station/iss-research/optical-fiber-production/">link</a></p>
+<p><img src="https://caffeineandlasers.com/Assets/FreeSpaceLaserCommunications/Pasted%20image%2020261105163310.png" alt="Microscope images comparing a crystallised optical fibre made on Earth with a smoother fibre made in microgravity"></p>
+<p>Optic fibres are not the only thing, with photonic crystals, nonlinear optical crystals and, I assume, other kinds of structures of interest to people outside of optics.</p>
+<p>All these experiments need to be monitored and their results sent back to Earth. As we do more science in space, we also need to think about how we get that information home.</p>
+<h2>Wrapping Up</h2>
+<p>In the past, satellites used to take photos on physical film canisters and drop them to Earth (<a href="https://en.wikipedia.org/wiki/CORONA_(satellite)">Corona Satellites</a>), now we are pointing thousands of sensors at Earth, mapping every centimetre multispectrally, multitemporally and multikickassery. We need a way to collect and process as much of that data as possible, especially as we launch even more missions.</p>
+<p>We can build instruments that measure almost anything from space. The question now is whether we can get all those measurements home. One way to help is to use lasers instead of radio—which brings us to <a href="https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20Optical%20Increases%20Datarates.html">Why Optical Increases Datarates</a>.</p>
+]]></content:encoded>
+      <link>https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20do%20we%20need%20all%20the%20data%20in%20space%20anyway.html</link>
+      <guid isPermaLink="false">https://caffeineandlasers.com/garden/FreeSpaceLaserCommunications/Why%20do%20we%20need%20all%20the%20data%20in%20space%20anyway.html#2026-11-20T00:00:00.000Z</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Garden</category>
+    </item>
     <item>
       <title><![CDATA[Please Stop Building Linux Phones. Build a tablet]]></title>
       <description><![CDATA[Every now and then I see attempts at a "Linux Phone" but I think that is a huge mistake because I need my phone to actually fucking work  I think a way better strategy is to start with a "Linux Tablet", because that I am much happier to tinker with and don't need to suffer the indignity of it failing at some socially embarrassing moment  Then you can boostrap you way onto mobile  OkayThankyouBye]]></description>
@@ -81,7 +316,6 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/please-stop-building-linux-phones-build-a-tablet.html</guid>
       <pubDate>Mon, 09 Nov 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The final stretch]]></title>
       <description><![CDATA[Time to get real.]]></description>
@@ -92,7 +326,6 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/the-final-stretch.html</guid>
       <pubDate>Mon, 02 Nov 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Wearable Touchscreens]]></title>
       <description><![CDATA[A glimpse into the future. You now need to pay for T-Shirt pro to remove ads from your clothes.]]></description>
@@ -114,7 +347,6 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/WearableTouchscreens.html</guid>
       <pubDate>Wed, 28 Oct 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[This time its different]]></title>
       <description><![CDATA[No seriously dude, trust me]]></description>
@@ -123,7 +355,6 @@ Yeah of course, we not the judges of who’s a man or not, there's enough of tha
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/thisTimeItsDifferent.html</guid>
       <pubDate>Wed, 07 Oct 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[There is No Such Thing as a Math Person]]></title>
       <description><![CDATA[The phrenology of a "math person"  ![](3c37252fca7b8f069913ed095eaa47ea.png) Phrenology, 1834 Credit: WikiMedia]]></description>
@@ -187,7 +418,6 @@ Phrenology, 1834<br>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ThereisNoSuchThingasaMathPerson.html</guid>
       <pubDate>Thu, 03 Sept 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[How to watch Netflix from the Moon]]></title>
       <description><![CDATA[A public lecture I delivered on the Australian National University's role in the Artemis II Mission]]></description>
@@ -199,7 +429,6 @@ Phrenology, 1834<br>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/HowToWatchNetflixOnTheMoon.html</guid>
       <pubDate>Fri, 21 Aug 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Academic Food Chain (In Australia)]]></title>
       <description><![CDATA[Basically no one outside of Academia actually understands how Academia works. That's understandable, I don't really know how a law office works. In anycase, here is a super short rundown on the Acedemic Food Chain]]></description>
@@ -241,7 +470,6 @@ Phrenology, 1834<br>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/AcademicFoodChainInAustralia.html</guid>
       <pubDate>Thu, 20 Aug 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Why does everything always look the same]]></title>
       <description><![CDATA[Lauren Leek's Fantastic Essay explores why in the age of personalized algorithms for everyone, everything feels so samey.]]></description>
@@ -260,7 +488,6 @@ Phrenology, 1834<br>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/zeroTemperatureCulture.html</guid>
       <pubDate>Mon, 17 Aug 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Does history actually lean to the left]]></title>
       <description><![CDATA[I do not think that it does. At least not necessarily.]]></description>
@@ -357,7 +584,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Whydoeshistoryleanleft.html</guid>
       <pubDate>Mon, 10 Aug 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[New Spider Just Dropped]]></title>
       <description><![CDATA[Australia has a spider who uses slingshot traps to catapult their prey.]]></description>
@@ -370,7 +596,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/NewSpiderJustDropped.html</guid>
       <pubDate>Wed, 01 Jul 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Bending things with lasers!]]></title>
       <description><![CDATA[A placeholder note for a paper on how atmosphere, oxidation, and laser parameters affect laser sheet metal forming.]]></description>
@@ -391,7 +616,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20260611_PreBendingDelayLaserSheetMetalForming.html</guid>
       <pubDate>Thu, 11 Jun 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Very Specific 3D Printed Tools]]></title>
       <description><![CDATA[Very Specific 3D Printed Tools]]></description>
@@ -413,7 +637,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/VerySpecific3DPrintedTools.html</guid>
       <pubDate>Sat, 06 Jun 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Robot tadpoles and spoofing frog communication]]></title>
       <description><![CDATA[A tiny TadBot that mimics tadpole ‘hunger’ vibrations — and what it means to fake a frog family signal.]]></description>
@@ -431,7 +654,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20260526_RobotTadpoles_SpoofingFrogCommunication.html</guid>
       <pubDate>Tue, 26 May 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[A Remarkably Simple Demonstration On Diffraction]]></title>
       <description><![CDATA[I spotted a remarkably simple demonstration of optical diffraction the other night, from looking across at the far away lights on the otherside of the train tracks from a balcony. I noticed they  looked quite different dependng on whether the flyscreen was open, or closed. Take a look:]]></description>
@@ -474,7 +696,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ARemarkablySimpleDemonstrationOnDiffraction.html</guid>
       <pubDate>Wed, 29 Apr 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Some thoughts on the role of astrophysics, AI and ML.]]></title>
       <description><![CDATA[DESCRIPTION]]></description>
@@ -492,7 +713,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/ACouplePapersOnAstrophysics.html</guid>
       <pubDate>Fri, 24 Apr 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Link: I've fired one of America's most powerful lasers – here's what a shot day looks like]]></title>
       <description><![CDATA[A look into what it's like working with one of America's most powerful lasers]]></description>
@@ -504,7 +724,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20260420_PowerfulLaserShotDay.html</guid>
       <pubDate>Mon, 20 Apr 2026 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Which Kind of Animal? Identity Meaning and Nature in Disco Elysium]]></title>
       <description><![CDATA[I've been thinking about how we find meaning in life after reading The Happiness Of Dogs by Mark Rowlands. I also finally played Disco Elysium, and I think I have thoughts on applying Rowlands thoughts to the game. A note on spoilers: I will be discussing the game without any care for spoilers. This is your only warning. Literally the very next sentence is a spoiler.]]></description>
@@ -611,7 +830,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/AnalysingDiscoElysiumlikeadog.html</guid>
       <pubDate>Sat, 14 Mar 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[How to build a Shack-Hartmann Wavefront Sensor]]></title>
       <description><![CDATA[A short buildlog / tutorial for how to build a Shack Hartmann Wavefront Sensor]]></description>
@@ -874,7 +1092,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/HowtobuildaSHWFS.html</guid>
       <pubDate>Thu, 12 Mar 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Removing blog comments and guestbook from Caffeine & Lasers]]></title>
       <description><![CDATA[Things with age verification and privacy invasion is getting pretty hairy here in Australia. I am not totally sure if my implementations of blog comments or a guestbook are in violation of Australia's rules. Who could of guessed these rushed through laws would be ambiguous and have unforseen drawbacks?]]></description>
@@ -887,7 +1104,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/RemovingCommentsAndGuestbook.html</guid>
       <pubDate>Thu, 12 Mar 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Its so over]]></title>
       <description><![CDATA[Its always "Its so over" the most before the "We're so back"]]></description>
@@ -897,7 +1113,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20260307_WeAreSoBack.html</guid>
       <pubDate>Sat, 07 Mar 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Intersecting Interests]]></title>
       <description><![CDATA[My contribution to the 2026 Feburary Indie Web Carnival]]></description>
@@ -921,7 +1136,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/IntersectingInterests.html</guid>
       <pubDate>Thu, 26 Feb 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The Chocolate Log: Lavender and Vanilla Dark Milk Chocolate]]></title>
       <description><![CDATA[I recently got my hands on a melanger and have been trying my hand at chocolate making. Only after starting this hobby, I found out that there are very few sources on the internet for home-scale chocolate making. Thankfully, we have The Chocolate Alchemist, whose giant shoulders I can stand on as I learn how this process works. However, with such a lack of knowledge on the internet, I figure this is my chance to add to the Internet's knowledge base.]]></description>
@@ -1031,7 +1245,6 @@ Anti-social behaviour is economically inefficient behaviour. It is a grubby atte
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/LavenderandVanillaDarkMilkChocolate.html</guid>
       <pubDate>Wed, 28 Jan 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Countering The Quantum Propaganda]]></title>
       <description><![CDATA[Replication of Quantum Factorisation Records with an 8-bit Home Computer, an Abacus, and a Dog]]></description>
@@ -1052,7 +1265,6 @@ hard it can be to disentangle their coats in the first place</li>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/CounteringQuantumPropagadna.html</guid>
       <pubDate>Thu, 15 Jan 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Does dithering still protect you from DeepFakes?]]></title>
       <description><![CDATA[Warning, this blogpost may self destruct in a unknown ammount of time.]]></description>
@@ -1194,7 +1406,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ExperimentswithdigitalManipulation.html</guid>
       <pubDate>Mon, 12 Jan 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Why humans are humanoid-shaped, and why Sci-Fi Mechs should not be]]></title>
       <description><![CDATA[This is a story through millions of years in its past to explain why humans are shaped the way we are, and millennia into the speculative future for why mechs should probably not replicate human geometry]]></description>
@@ -1281,7 +1492,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/WhyhumansarehumanoidshapedandwhySciFiMechsshouldnotbe.html</guid>
       <pubDate>Fri, 09 Jan 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[100 Days of 2026]]></title>
       <description><![CDATA[Publically declaring my goals for hte first 100 days fo 2026]]></description>
@@ -1312,7 +1522,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/100Daysof2025.html</guid>
       <pubDate>Fri, 02 Jan 2026 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Late Night Doodles]]></title>
       <description><![CDATA[Sharing some more drawings.]]></description>
@@ -1339,7 +1548,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20251218_lateNightDoodles copy.html</guid>
       <pubDate>Thu, 18 Dec 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Bad Art Day]]></title>
       <description><![CDATA[Sharing an afternoon of doodling.]]></description>
@@ -1409,7 +1617,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20251214_NewPhotoDrop.html</guid>
       <pubDate>Sun, 14 Dec 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Caffeine And Lasers Wrapped 2025]]></title>
       <description><![CDATA[My 2025 Wrapped.]]></description>
@@ -1504,7 +1711,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/CaffeineAndLasersWrapped2025.html</guid>
       <pubDate>Sat, 13 Dec 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Three Predictions For The Web]]></title>
       <description><![CDATA[My submission for the December 2025 IndieWeb Carnival]]></description>
@@ -1557,7 +1763,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ThreePredicitionsForTheWeb.html</guid>
       <pubDate>Wed, 03 Dec 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Wormz in Space!]]></title>
       <description><![CDATA[The UK Space Agency is sending wormz to space, (on the ISS) to study biological effects of spaceflight]]></description>
@@ -1572,7 +1777,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20251201_WormsInSpace.html</guid>
       <pubDate>Mon, 01 Dec 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The Stupid AI Risks]]></title>
       <description><![CDATA[Here I explore some of the missing middle of AI risks. The stupid risks, not caused by ultraintelligent artificial super intelligence, instead by pluggisng a dumb ai into a complex system]]></description>
@@ -1638,7 +1842,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/TheStupidAIRisks.html</guid>
       <pubDate>Thu, 27 Nov 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The Horrible Economics Of Digital Entertainment]]></title>
       <description><![CDATA[Like software, digital entertainment is infinitely reproducible (for free); however, unlike software, it is easily substitutable (replaceable). This has grave impacts for artists, making the demand curve much slipperier.]]></description>
@@ -1670,7 +1873,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/DigitalEntertainmentEconomics.html</guid>
       <pubDate>Sun, 23 Nov 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[4 Gravitons - Mandatory Dumb Acronyms]]></title>
       <description><![CDATA[An amusing post by 4 Gravitons which I am sharing its entirety here.]]></description>
@@ -1691,7 +1893,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/WhatsWithAllTheAcronyms.html</guid>
       <pubDate>Sun, 23 Nov 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Learning Reinforcment Learning]]></title>
       <description><![CDATA[I found myself needing to design some reinforcement learning for some of my work and came across this fantastic video.]]></description>
@@ -1702,7 +1903,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/LearningRL.html</guid>
       <pubDate>Mon, 17 Nov 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[A Good Day on the Web]]></title>
       <description><![CDATA[Today was a good day for me on the internet. I was struggling with a design for a hobby project I am in the planning stages of, so i hit up the Laser Pointer Forum asking for advice on how to build a particular piece of kit. The helpful folks there pointed me to The Laser Cookbook by Gordon McComb, so I gave it a search and it was avaliable to borrow on the Internet Archive's Website! And had exact instructions to for what I was trying to build. Sometimes the internet is just great!]]></description>
@@ -1712,7 +1912,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/AGoodDayOnTheWeb.html</guid>
       <pubDate>Thu, 30 Oct 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[IAC 2025 Reflections]]></title>
       <description><![CDATA[I attended IAC 2025 last week in my home city of beautiful Sydney!]]></description>
@@ -1752,7 +1951,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/IACPublicBlog.html</guid>
       <pubDate>Wed, 08 Oct 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[I was on a podcast!]]></title>
       <description><![CDATA[I recently appeared on my friend's podcast "The Nerd and the Scientist".]]></description>
@@ -1765,7 +1963,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/TheNerdAndTheScientist.html</guid>
       <pubDate>Sat, 04 Oct 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The IgNobel Cacio e Pepe]]></title>
       <description><![CDATA[Preparing Cacio e Pepe as prescribed by teh 2025 IgNobel Prize winning paper]]></description>
@@ -1897,7 +2094,6 @@ This blogpost may not last very long depending on how technology goes
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Blogpost-FollowingthescientificCacioePepeProcess.html</guid>
       <pubDate>Mon, 22 Sept 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[How to Actually Take notes]]></title>
       <description><![CDATA[I've seen way too many people ask how do you use Obsidian, how do you take notes, it all seems so daunting. To be completely honest, it seems really obvious to me. So I figured I would just write down what I do.]]></description>
@@ -1947,7 +2143,6 @@ Since Obsidian has backlinks, I create an empty note with the name of anyone I h
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/HowtoActuallyTakenotes.html</guid>
       <pubDate>Sun, 31 Aug 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Statistics for fun, science and art]]></title>
       <description><![CDATA[Here's a pretty photo I made using Python and some neat mathematics and statistics.]]></description>
@@ -2083,7 +2278,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Blog-Statsforfunscienceandart.html</guid>
       <pubDate>Fri, 08 Aug 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Dumb Realisation about a niche problem]]></title>
       <description><![CDATA[Just wanted to share a quick solution I realised about my relationship to "short form content". In general I do not consume (or at least try my best not to consume) short form / vertical videos. Too addictive, don't want to wastew the time on it.]]></description>
@@ -2099,7 +2293,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/DumbRealisationaboutanicheproblem.html</guid>
       <pubDate>Thu, 31 Jul 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[My favourite aliens]]></title>
       <description><![CDATA[This is a blogpost about my favourite aliens.]]></description>
@@ -2167,7 +2360,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Blogpost-Myfavouritealiens.html</guid>
       <pubDate>Wed, 30 Jul 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[It Turns Out The Eldritch Horror Was The Corporations We Worked At Along The Way]]></title>
       <description><![CDATA[I just stumbled accross an interesting paper on organisations with an abstract I just had to share. (Sections removed for emphasis, clarity and comedy)]]></description>
@@ -2184,7 +2376,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/ItTurnsOutTHeEldritchHorrorWasTheCorposWeWorkedAtaAlongTheWay.html</guid>
       <pubDate>Tue, 29 Jul 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[(A different reason) Why You Should Anthropomorphise LLMs, (Or Maybe Not)]]></title>
       <description><![CDATA[The other day I read this great blog-post about why you shouldn't anthropomorphise LLMs. I agree with all the specifics of the post, but also slightly disagree with AddXorRol's epistemic framework.  Then I read this response by seangodecke explaining why you should. I went into it assuming that Sean would bring up my criticisms, because they seem so obvious, but he took a completely different angle to me. So I figured I will throw my hat into the ring about why I think sometimes it is useful to anthropomorphise LLMs (even if it is not the most correct framework).]]></description>
@@ -2226,7 +2417,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/AnthroLLM.html</guid>
       <pubDate>Mon, 14 Jul 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Biology is cool again]]></title>
       <description><![CDATA[Biology was never not cool to be honest, but I stumbled upon another mind melting phenomenon.]]></description>
@@ -2243,7 +2433,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/BiologyIsCoolAgain.html</guid>
       <pubDate>Wed, 25 Jun 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[BlogPost   Digitizing Paper notes in the 21st Century]]></title>
       <description><![CDATA[Shoutout to Heals for sharing their own workflow in a Mastodon post for inspiring me.]]></description>
@@ -2275,7 +2464,6 @@ plt.show()
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/BlogPost-DigitizingPapernotesinthe21stCentury.html</guid>
       <pubDate>Mon, 23 Jun 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Transhumanism in a Technofeudal Society]]></title>
       <description><![CDATA[I can not stop thinking about Peter Watts novel Blindsight (2006). It keeps me up at night thinking about its implications and what it says about humanity. Let me tell you about it.]]></description>
@@ -2347,7 +2535,6 @@ They succeed in controlling us — our decisions, our desires — even without a
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/TranshumanisminaTechnofeudalSociety.html</guid>
       <pubDate>Wed, 04 Jun 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[A great excerpt from the happiness of dogs]]></title>
       <description><![CDATA[The following is a paraphrased exerpt from Mark Rowland's book "The Happiness of Dogs". I haven't finished it yet, but even from chapter one I would reccomend it.]]></description>
@@ -2362,7 +2549,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Agreatexcerptfromthehappinessofdogs.html</guid>
       <pubDate>Sun, 01 Jun 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Update on 3D Printing My PhD]]></title>
       <description><![CDATA[As promised, I printed it in transparent PETG.... And it looked terrible. Somehow the internal support is more visible than the holes I was trying to show, which instead got clogged up.]]></description>
@@ -2374,7 +2560,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Updateon3DPrintingMyPhD.html</guid>
       <pubDate>Sat, 31 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Two Click Obsidian To the Web Automation]]></title>
       <description><![CDATA[Here is a quick write up for method I threw together for getting my writing out of Obsidian and into my website.]]></description>
@@ -2428,7 +2613,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/TwoClickObsidianTotheWebAutomation.html</guid>
       <pubDate>Fri, 30 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[3D Printing For Better Science Communication]]></title>
       <description><![CDATA[Reporting progress on a 3D visualisation to assist in my science communication.]]></description>
@@ -2448,7 +2632,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/3DPrintedPhDVisualisations.html</guid>
       <pubDate>Thu, 29 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[On Observing Time]]></title>
       <description><![CDATA[Sharing another link to another neat site]]></description>
@@ -2459,7 +2642,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/OnObservingTime.html</guid>
       <pubDate>Wed, 28 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[On Personal Style And Role Models]]></title>
       <description><![CDATA[I finally break my silence and share how I was STEMbofied]]></description>
@@ -2491,7 +2673,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/On Personal Style And Rolemodels.html</guid>
       <pubDate>Tue, 27 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Virtual Lab Tour]]></title>
       <description><![CDATA[A quick look around what I am working on these days]]></description>
@@ -2537,7 +2718,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/VirtualLabTour.html</guid>
       <pubDate>Sun, 25 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Crystal Lattice Structure of Popcorn]]></title>
       <description><![CDATA[Future IgNobel Prize Winning Research Opportunity]]></description>
@@ -2553,7 +2733,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Crystal Lattice Structure of Popcorn.html</guid>
       <pubDate>Thu, 15 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Really Cool Pacemaker Technology]]></title>
       <description><![CDATA[Researchers at Northwestern University have just broke the record for the smallest pacemaker.]]></description>
@@ -2578,7 +2757,6 @@ Not only does my dog accept his iguana herding duties with zeal, it seems to be 
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Really Cool Pacemaker Technology.html</guid>
       <pubDate>Tue, 13 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Where did ad supported media come from?]]></title>
       <description><![CDATA[Where did the concept of "Advertisement Supported Content" even come from? It is more recent than you think]]></description>
@@ -2620,7 +2798,6 @@ The conclusions drawn from the historical argument are mostly mine.</em></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/WhereDidBroadcastAdsComeFrom.html</guid>
       <pubDate>Wed, 07 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Commands In LLMs]]></title>
       <description><![CDATA[I wanted to share a blogpost by [dbreunig](https://www.dbreunig.com) which mirrors a desire I have in the develkopment of LLM tech. [The Post](https://www.dbreunig.com/2025/05/06/you-got-commands-in-my-prompt.html). In short, we need to introduce more *slash* commands.]]></description>
@@ -2630,7 +2807,6 @@ The conclusions drawn from the historical argument are mostly mine.</em></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Commands In LLMs.html</guid>
       <pubDate>Wed, 07 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Minor Reddit RSS Feed Updates]]></title>
       <description><![CDATA[I added an extra feature to the reddit RSS feed generator to allow users to choose what timeframe to extract top posts for.]]></description>
@@ -2644,7 +2820,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/MInor Reddit RSS Feed Updates.html</guid>
       <pubDate>Mon, 05 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Reddit RSS Feed Generator]]></title>
       <description><![CDATA[Yes I am aware of the wild shift in tone. I am angry that I **have** to use reddit, I still don't like it. Here is a tool to get it into your RSS reader. [Check it out](/reddit-rss.html)]]></description>
@@ -2656,7 +2831,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Reddit RSS Feed Generator.html</guid>
       <pubDate>Fri, 02 May 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Reddit Sucks For Hobbies]]></title>
       <description><![CDATA[It's frustrating that nearly every niche interest and hobby's main online community exists on Reddit, because Reddit is fucking terrible for fostering genuine communities.]]></description>
@@ -2671,7 +2845,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/Reddit Sucks For Hobbies.html</guid>
       <pubDate>Wed, 30 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Podcast is the best medium for horror fiction.]]></title>
       <description><![CDATA[Just raving about a couple audio-ficiton podcasts I have been listening to.]]></description>
@@ -2694,7 +2867,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250429_HorrorPodcasts.html</guid>
       <pubDate>Tue, 29 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Post-Truth Marketing (and a Really Tasty Beer)]]></title>
       <description><![CDATA[I rant about deceptive branding, nihilism and beer.]]></description>
@@ -2751,7 +2923,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/PostTruthBeer.html</guid>
       <pubDate>Sun, 27 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Fixed my feeds. Again.]]></title>
       <description><![CDATA[Whoops, thought I fixed my RSS feeds [last week](https://caffeineandlasers.com/notes/20250417_AddingExtraFeeds.html), Turns out I just broke it again in a new way. This time, they should be working. I think.]]></description>
@@ -2761,7 +2932,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250427_FixedTheFeed_Again.html</guid>
       <pubDate>Sun, 27 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Another reason why libraries are great]]></title>
       <description><![CDATA[They reduce this risk in picking books.]]></description>
@@ -2779,7 +2949,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/anotherReasonWhyLibrariesAreGreat.html</guid>
       <pubDate>Tue, 22 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Technofeudalism in 4 comic panels]]></title>
       <description><![CDATA[I tried to compress Yannis Varoufakis "Technofeudalism - What Killed Capitalism" into 4 poorly drawn comic panels]]></description>
@@ -2793,7 +2962,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250420_Technofeudalism.html</guid>
       <pubDate>Sun, 20 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[New Feeds!]]></title>
       <description><![CDATA[Quiet few months. Turns out my RSS feed was broken. Sorry for the spam of todays three posts.]]></description>
@@ -2813,7 +2981,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250417_AddingExtraFeeds.html</guid>
       <pubDate>Thu, 17 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Open Source Quantum Magnetometers]]></title>
       <description><![CDATA[Its kind of wild that Quantum tech has gotten to the point where folks are sharing Open Source schematics for N-V Quantum Magnetomer's with a total BOM of >$250AUD.]]></description>
@@ -2825,7 +2992,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250416_QuantumMagnetometers.html</guid>
       <pubDate>Wed, 16 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Learning About Rainbows]]></title>
       <description><![CDATA[One of my favourite sites on the IndieWeb RainbowSpec focuses entirely on learning everything you could possibly want about the optics of rainbows.]]></description>
@@ -2836,7 +3002,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/notes/20250416_rainbowspec.html</guid>
       <pubDate>Wed, 16 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Beer And Optics]]></title>
       <description><![CDATA[It is well known that Physicists have a special relationship with beer. There is just something magical about the amber fluid. Here I want to discuss the ways in which beer and the desire to improve the brewing process furthered humanities analytic chemistry techniques by clever applications of optical physics! We will be discussing the analytic colourimeter, and the refractometer.]]></description>
@@ -2870,7 +3035,6 @@ so the only way for me to find out if you like my content is to say hello :)</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/beerAndOptics.html</guid>
       <pubDate>Sat, 12 Apr 2025 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[On the role of technical skills in fighting power]]></title>
       <description><![CDATA[If you are unhappy with the the powers that be, (regardless of who you think that is), you should understand the tools to fight them. Tip: Regulation wont be enough]]></description>
@@ -2907,7 +3071,6 @@ Specifically, progressives are often reluctant to engage with techno-capital on 
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/technicalSkillsAsPraxis.html</guid>
       <pubDate>Tue, 01 Apr 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[My PhD Explained at 5 Levels]]></title>
       <description><![CDATA[Finally getting round to explaining what I actually research]]></description>
@@ -2939,7 +3102,6 @@ Credit: <a href="https://simple.wikipedia.org/wiki/Adaptive_optics">WikiMedia</a
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/phdAt5Levels.html</guid>
       <pubDate>Sun, 23 Mar 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Embedding your latest Mastodon Post into your webpage]]></title>
       <description><![CDATA[Quick tutorial on how to dynamically embed your latest mastodon post into your static webpage]]></description>
@@ -2973,7 +3135,6 @@ Credit: <a href="https://simple.wikipedia.org/wiki/Adaptive_optics">WikiMedia</a
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/embeddingYourLatestMastodonPost.html</guid>
       <pubDate>Fri, 21 Mar 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Automating Your RSS Feed with 11ty]]></title>
       <description><![CDATA[Here is a quick write-up on how to automate a little more of your personal website.]]></description>
@@ -3116,7 +3277,6 @@ eleventyExcludeFromCollections: true
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/automatingYourRSS.html</guid>
       <pubDate>Mon, 17 Mar 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[How I do My Research (As a PhD Student)]]></title>
       <description><![CDATA[Yet another PhD student explains their personal knowledge management system.]]></description>
@@ -3213,7 +3373,6 @@ eleventyExcludeFromCollections: true
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/How_I_do_my_Research(As_a_PhD_Student).html</guid>
       <pubDate>Sun, 16 Mar 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Plant Monitor Prototype Update]]></title>
       <description><![CDATA[Update on the development of a wireless plant monitor prototype, including its features, functionality, and goals.]]></description>
@@ -3352,7 +3511,6 @@ Why not just buy something, use an existing framework, check my plants myself, d
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/20250124PlantMonitorPrototypeUpdate.html</guid>
       <pubDate>Fri, 24 Jan 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Keep Your Ego In Check (Above The Robots)]]></title>
       <description><![CDATA[The secret to effectively using LLMs is having a bigger ego than the AI. This blog post explores how to harness the power of AI while maintaining human strengths.]]></description>
@@ -3387,7 +3545,6 @@ Why not just buy something, use an existing framework, check my plants myself, d
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/KeepYourEgoInCheck(AboveTheAI).html</guid>
       <pubDate>Wed, 15 Jan 2025 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Introducing ChiScraper]]></title>
       <description><![CDATA[Introducing ChiScraper, an open-source tool designed to help researchers streamline their ArXiv experience by combining keyword matching with LLM-powered ranking.]]></description>
@@ -3448,7 +3605,6 @@ straightforward, and you can be up and running in minutes, whether you choose to
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ChiScraperIntroduction.html</guid>
       <pubDate>Mon, 18 Nov 2024 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[ChiCurate]]></title>
       <description><![CDATA[Introducing ChiCurate, an open-source tool designed to help researchers streamline their ArXiv experience by combining keyword matching with LLM-powered ranking.]]></description>
@@ -3516,7 +3672,6 @@ pip install -r requirements.txt</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/ChiCurate.html</guid>
       <pubDate>Sun, 17 Nov 2024 11:00:00 +1100</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Where are all the aliens?]]></title>
       <description><![CDATA[They arn't talking to us right now.]]></description>
@@ -3547,7 +3702,6 @@ pip install -r requirements.txt</p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Aliens.html</guid>
       <pubDate>Mon, 30 Sept 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[The Case For Power CoOps]]></title>
       <description><![CDATA[Exploring the potential of supplier cooperatives in the power generation industry, particularly with the rise of solar panels and battery storage.]]></description>
@@ -3607,7 +3761,6 @@ For centuries, farmers have pooled commodities into co-ops to trade as blocks. T
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/TheCaseForPowerCoOps.html</guid>
       <pubDate>Mon, 30 Sept 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[What Science Says About Coffee Grinding]]></title>
       <description><![CDATA[Delving into the scientific aspects of coffee grinding, exploring the effects of electrostatic charges and strategies to mitigate them for a better cup of coffee.]]></description>
@@ -3694,7 +3847,6 @@ cheaper home grinders?</li>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/WhatScienceSaysAboutCoffeeGrinding.html</guid>
       <pubDate>Fri, 30 Aug 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[LoFi Terminal]]></title>
       <description><![CDATA[A minimalist audio player that does its job without any frills.]]></description>
@@ -3769,7 +3921,6 @@ cheaper home grinders?</li>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/lofiRadio.html</guid>
       <pubDate>Sun, 11 Aug 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[RSS]]></title>
       <description><![CDATA[A short explainer on how to set-up your very own RSS feed]]></description>
@@ -3894,7 +4045,6 @@ you update your blog! No other maintenance needed. Feel free to use the button b
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/rss.html</guid>
       <pubDate>Fri, 09 Aug 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Perceptibility]]></title>
       <description><![CDATA[Exploring the intersection of philosophy, psychology, and physics in understanding perception and the self.]]></description>
@@ -3970,7 +4120,6 @@ p(O)" title="\langle{O}|{R}\rangle = p(O)"></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/Perceptibility.html</guid>
       <pubDate>Mon, 05 Aug 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[An Introduction To LCOS]]></title>
       <description><![CDATA[An introduction to Liquid Crystal on Silicon (LCOS) technology, covering its principles, applications, and the author's personal experience working with it.]]></description>
@@ -4015,7 +4164,6 @@ box"></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/IntroToLCOS.html</guid>
       <pubDate>Thu, 01 Aug 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[From Student To Industry]]></title>
       <description><![CDATA[This is a transcript for a talk I delivered to Joel Carpenters UQ Optics class in 2022. I found it in my notes and did not bother to re-read it before uploading. Feel free to yell at me if I\'ve made any mistakes]]></description>
@@ -4053,7 +4201,6 @@ box"></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/fromStudentToIndustry.html</guid>
       <pubDate>Sun, 28 Jul 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[Anatomy of the Espresso]]></title>
       <description><![CDATA[What even is an espresso?]]></description>
@@ -4126,7 +4273,6 @@ box"></p>
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/20240725T075059.html</guid>
       <pubDate>Thu, 25 Jul 2024 10:00:00 +1000</pubDate>
     </item>
-    
     <item>
       <title><![CDATA[RSS For Reddit]]></title>
       <description><![CDATA[Learn how to use RSS to improve your Reddit experience by subscribing to subreddits anonymously and avoiding the Infinite Sludge Algorithm.]]></description>
@@ -4173,7 +4319,6 @@ Example: <code>https://reddit.com/r/3Dprinting/top/.rss?limit=5</code> This will
       <guid isPermaLink="true">https://caffeineandlasers.com/blogs/RSSforReddit.html</guid>
       <pubDate>Mon, 15 Jan 2024 11:00:00 +1100</pubDate>
     </item>
-    
     
     
     <item>
