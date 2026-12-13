@@ -6,9 +6,22 @@
     <link>https://caffeineandlasers.com/Library.html</link>
     <atom:link href="https://caffeineandlasers.com/feeds/books.xml" rel="self" type="application/rss+xml"/>
     
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <ttl>1440</ttl>
 
+    
+    <item>
+      <title><![CDATA[The Emperor's Soul by Brandon Sanderson]]></title>
+      <description><![CDATA[
+        <p><strong>Rating:</strong> 🟩</p>
+        <p><strong>Type:</strong> Fiction</p>
+        <p><img src="https://caffeineandlasers.com/Assets/book-covers/978-1-61696-092-6.jpg" alt="Cover of The Emperor's Soul" style="max-width: 200px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></p>
+        <p></p>
+      ]]></description>
+      <link>https://caffeineandlasers.com/books/the-emperors-soul.html</link>
+      <guid isPermaLink="true">https://caffeineandlasers.com/books/the-emperors-soul.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     
     <item>
       <title><![CDATA[Hard New World: Australia's Post-American Future by Hugh White]]></title>
