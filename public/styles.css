@@ -1222,6 +1222,107 @@ main img:not([src$=".gif"]) {
     border-radius: 2px;
 }
 
+.wrapped-post {
+    container-type: inline-size;
+}
+
+.wrapped-post .spoiler {
+    background: #000;
+    color: transparent;
+    cursor: pointer;
+}
+
+.wrapped-post .spoiler:is(:hover, :focus) {
+    color: #fff;
+}
+
+.wrapped-album,
+.wrapped-with-art {
+    display: grid;
+    align-items: start;
+    gap: .75rem 1.25rem;
+    margin-block: 1rem 1.5rem;
+}
+
+:is(.wrapped-album, .wrapped-with-art) > div > :first-child {
+    margin-block-start: 0;
+}
+
+:is(.wrapped-album, .wrapped-with-art) > div > :last-child {
+    margin-block-end: 0;
+}
+
+.wrapped-album > img,
+.wrapped-with-art img,
+.wrapped-game,
+.wrapped-tv {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wrapped-art-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(.5rem, 2cqi, 1rem);
+}
+
+.wrapped-with-art--single > img {
+    max-width: 12rem;
+}
+
+.wrapped-art-pair figure {
+    margin: 0;
+}
+
+.wrapped-art-pair figcaption p {
+    margin: .4rem 0 0;
+    overflow-wrap: anywhere;
+}
+
+.wrapped-game,
+.wrapped-tv {
+    margin: 1rem auto 1.5rem;
+}
+
+.wrapped-tv {
+    max-width: 44rem;
+}
+
+.wrapped-video {
+    max-width: 32rem;
+    margin: 1rem auto 1.5rem;
+    text-align: center;
+}
+
+.wrapped-video iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.wrapped-video figcaption p {
+    margin: .4rem 0 0;
+    font-size: .9em;
+}
+
+@container (min-width: 28rem) {
+    .wrapped-album,
+    .wrapped-with-art--single {
+        grid-template-columns: minmax(0, 1fr) calc(100% / 3);
+    }
+
+    .wrapped-with-art:not(.wrapped-with-art--single) {
+        grid-template-columns: minmax(0, 1fr) calc(100% * 2 / 3);
+    }
+
+    .wrapped-with-art--single > img {
+        max-width: 100%;
+    }
+}
+
 .post-year > summary { border-color: var(--color-border-light); }
 
 .tag-filter-radios label {
